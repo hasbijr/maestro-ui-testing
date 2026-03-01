@@ -1,0 +1,17 @@
+appId: com.wdiodemoapp
+---
+- launchApp:
+    clearState: true
+- tapOn: Swipe
+- assertVisible: Swipe horizontal
+- swipe:
+    direction: LEFT
+- assertVisible: GREAT COMMUNITY
+- swipe:
+    start: 50%, 30%
+    end: 50%, 10%
+- swipe:
+    start: 50%, 80%
+    end: 50%, 10%
+- assertVisible: You found me!!!
+- takeScreenshot: Test Case 3

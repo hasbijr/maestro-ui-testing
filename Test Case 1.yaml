@@ -1,0 +1,14 @@
+appId: com.wdiodemoapp
+---
+- launchApp:
+    clearState: true
+- tapOn: Login
+- tapOn: Email
+- inputText: "testuser@example.com"
+- tapOn: Password
+- inputText: "Password123!"
+- tapOn: button-LOGIN
+- assertVisible: "Success"
+- takeScreenshot: LoginSuccess
+- takeScreenshot: Test Case 1
+- tapOn: OK

@@ -1,0 +1,17 @@
+appId: com.wdiodemoapp
+---
+- launchApp:
+    clearState: true
+
+- tapOn: "Forms"
+- assertVisible: Form components
+
+- tapOn: text-input
+- inputText: "Hello World"
+- tapOn: switch
+- tapOn: Dropdown
+- tapOn: "webdriver.io is awesome"
+- tapOn: Active
+- assertVisible: "This button is active"
+- tapOn: OK
+- takeScreenshot: Test Case 2
